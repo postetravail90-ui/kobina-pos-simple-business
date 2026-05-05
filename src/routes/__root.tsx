@@ -1,4 +1,5 @@
 import { Outlet, Link, createRootRoute, HeadContent, Scripts } from "@tanstack/react-router";
+import "../i18n";
 
 import appCss from "../styles.css?url";
 
