@@ -61,10 +61,22 @@
   --color-sidebar-ring: var(--sidebar-ring);
 }
 
+@theme inline {
+  --font-display: "Sora", "ui-sans-serif", system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", "ui-sans-serif", system-ui, sans-serif;
+  --color-brand: var(--brand);
+  --color-brand-foreground: var(--brand-foreground);
+  --color-brand-soft: var(--brand-soft);
+  --color-sun: var(--sun);
+  --color-leaf: var(--leaf);
+  --color-clay: var(--clay);
+}
+
 :root {
-  --radius: 0.625rem;
-  --background: oklch(1 0 0);
-  --foreground: oklch(0.129 0.042 264.695);
+  --radius: 1rem;
+  /* Warm cream background, deep forest text */
+  --background: oklch(0.985 0.012 80);
+  --foreground: oklch(0.22 0.04 150);
   --card: oklch(1 0 0);
   --card-foreground: oklch(0.129 0.042 264.695);
   --popover: oklch(1 0 0);
